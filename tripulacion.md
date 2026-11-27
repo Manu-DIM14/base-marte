@@ -5,3 +5,4 @@
 3. Larisa (medico)
 4. Nieves (geologa)
 5. Pepe (animador)
+6. Noa (periodista)
