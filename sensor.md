@@ -1,1 +1,1 @@
-Sensor V1
+Sensor V2
