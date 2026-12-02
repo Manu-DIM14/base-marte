@@ -8,3 +8,5 @@
 6. Noa (periodista)
 7. Fernandez (comandante)
 8. Ramon (jefe de maquinas)
+9. Ken (piloto)
+
