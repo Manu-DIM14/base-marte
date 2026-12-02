@@ -4,3 +4,4 @@ Salida: enero 2027
 Hora de salida 12:00
 Llegada a Marte febrero 2027
 URGENTE nueva fecha de salida 02/02/2027
+x
