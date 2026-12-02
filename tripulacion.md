@@ -7,3 +7,4 @@
 5. Pepe (animador)
 6. Noa (periodista)
 7. Fernandez (comandante)
+8. Ramon (jefe de maquinas)
