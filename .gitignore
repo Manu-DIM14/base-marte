@@ -2,3 +2,4 @@ logs
 build
 *.log
 .env
+/MANU_INFO/HERRAMIENTAS_COLABORATIVAS/git-lab/base-marte/cache.tmp
