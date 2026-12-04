@@ -6,4 +6,5 @@ Llegada a Marte febrero 2027
 URGENTE nueva fecha de salida 02/02/2027
 x
 cambio B y cambio A
+Prueba de viernes para ver si se usar stash
 
